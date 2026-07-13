@@ -8,15 +8,6 @@ procesos protegidos Antimalware Protected Process Light mediante los drivers
 
 <video src="killers.mov" controls width="100%"></video>
 
-[Reproducir el vídeo](killers.mov)
-
-## Presentación
-
-<object data="BYOVD_KILLER.pdf" type="application/pdf" width="100%" height="800">
-    <a href="BYOVD_KILLER.pdf">Abrir la presentación BYOVD Killer</a>
-</object>
-
-[Abrir la presentación](BYOVD_KILLER.pdf)
 
 ## Contenido
 
@@ -69,5 +60,4 @@ El ejecutable y el driver cifrado deben proceder del mismo paquete.
 - Python 3
 - GNU Make
 - MinGW-w64 para AMD64
-- `zip`
 - Windows x64 para ejecutar las pruebas
