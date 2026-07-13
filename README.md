@@ -6,14 +6,23 @@ procesos protegidos Antimalware Protected Process Light mediante los drivers
 
 ## Demostración
 
-<video src="killers.mov" controls width="100%"></video>
+[![Demostración BYOVD Killer](killers.gif)](killers.mov)
 
+[Reproducir el vídeo](killers.mov)
+
+## Presentación
+
+[![Presentación BYOVD Killer](BYOVD_KILLER.png)](BYOVD_KILLER.pdf)
+
+[Abrir la presentación](BYOVD_KILLER.pdf)
 
 ## Contenido
 
 ```text
 .
 ├── BYOVD_KILLER.pdf
+├── BYOVD_KILLER.png
+├── killers.gif
 ├── killers.mov
 └── POC
     ├── K7RKScan
